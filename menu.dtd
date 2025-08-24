@@ -1,0 +1,8 @@
+<!ELEMENT menu(category,item+)>
+<!ELEMENT category (#PCDATA)>
+
+<!ELEMENT item(Name,Description,Price)>
+
+<!ELEMENT Name (#PCDATA)>
+<!ELEMENT Description (#PCDATA)>
+<!ELEMENT Price (#PCDATA)>

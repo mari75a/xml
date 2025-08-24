@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE menu SYSTEM "menu.dtd" >
+
+<menu>
+    <category>food</category>
+    <item>
+            <Name>Sushi</Name>
+            <Description>Japanese, raw fish
+filletcovering rice</Description>
+            <Price>$ 9.95</Price>
+
+    </item>
+    <item>
+            <Name>Kimchi</Name>
+            <Description>Korean, pickled
+cabbage,very hot</Description>
+            <Price>$4.95</Price>
+
+    </item>
+    <item>
+            <Name>Sesame</Name>
+            <Description>Chinese, fried chicken
+sweet</Description>
+            <Price>$7.95</Price>
+
+    </item>
+
+</menu>
